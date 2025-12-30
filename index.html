@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Department</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #0055a5;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background: #003366;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        section {
+            flex: 3;
+            background: white;
+            padding: 20px;
+            margin-right: 20px;
+        }
+
+        aside {
+            flex: 1;
+            background: #e6e6e6;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #000;
+        }
+
+        th {
+            background-color: #0055a5;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+
+        button {
+            background-color: #0055a5;
+            color: white;
+            border: none;
+        }
+
+        button:hover {
+            background-color: #003366;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+            section {
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Department of Computer Science</h1>
+        <p><em>Empowering Students with Technology</em></p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <section id="about">
+            <h2>About the Department</h2>
+            <p>
+                The <strong>Computer Science Department</strong> offers quality education in
+                programming, databases, web technologies, and software development.
+            </p>
+
+            <h3>Vision</h3>
+            <ul>
+                <li>Quality Technical Education</li>
+                <li>Industry-Oriented Learning</li>
+                <li>Research & Innovation</li>
+            </ul>
+
+            <!-- Gallery -->
+            <div id="gallery">
+                <h3>Department Gallery</h3>
+
+                <!-- Bootstrap responsive image -->
+                <img 
+                    src="https://st2.depositphotos.com/3591429/11430/i/450/depositphotos_114301818-stock-photo-students-studying-together.jpg"
+                    class="img-fluid rounded shadow"
+                    alt="Students studying together">
+            </div>
+
+            <!-- Courses -->
+            <h3 id="courses">Courses Offered</h3>
+            <table>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Course Name</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>CS101</td>
+                    <td>Programming in C</td>
+                    <td>1 Semester</td>
+                </tr>
+                <tr>
+                    <td>CS202</td>
+                    <td>Web Technologies</td>
+                    <td>1 Semester</td>
+                </tr>
+            </table>
+
+            <!-- Contact -->
+            <h3 id="contact">Contact Us</h3>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <aside>
+            <h3>Announcements</h3>
+            <p><strong>📢 New Admissions Open!</strong></p>
+            <p>Workshops on HTML, CSS coming soon.</p>
+
+            <h3>Quick Links</h3>
+            <ol>
+                <li>Academic Calendar</li>
+                <li>Faculty Details</li>
+                <li>Exam Results</li>
+            </ol>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Computer Science Department | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
